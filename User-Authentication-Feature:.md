@@ -1,4 +1,4 @@
-User Authentication Feature:
+### User Authentication Feature:
 
 Implement user login page with email/username and password fields.
 
@@ -20,13 +20,13 @@ Send a verification email for account activation.
 
 Forgot Password Feature:
 
-Implement a "Forgot Password" link on the login page.
+- Implement a "Forgot Password" link on the login page.
 
-Allow users to enter their email address to receive a password reset link.
+- Allow users to enter their email address to receive a password reset link.
 
-Generate a unique token for password reset requests.
+- Generate a unique token for password reset requests.
 
-Provide a secure password reset mechanism.
+- Provide a secure password reset mechanism.
 
 Additional Requirements:
 
@@ -40,7 +40,7 @@ Testing: Conduct thorough testing of authentication and registration features to
 
 
 
-Epics
+### Epics
 
 Epic 1: User Authentication
 
